@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace with your deployed domain once live
-Sitemap: https://gavhadvishal03-vrg.github.io/FUTURE_FS_01/sitemap.xml
+Sitemap: https://gavhadvishal03-vrg.github.io/portfolio/sitemap.xml

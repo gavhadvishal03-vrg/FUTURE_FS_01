@@ -128,12 +128,12 @@ export const PROJECTS = [
     type: 'Full-Stack Web Project',
     year: '2026',
     featured: false,
-    image: `${import.meta.env.BASE_URL}images/portfolio-fs01.jpg`,
+    image: `${import.meta.env.BASE_URL}images/portfolio-preview.jpg`,
     imageAlt: 'Live screenshot of Vishal Rajendra Gavhad personal portfolio website',
     stack: ['React', 'Vite', 'JavaScript', 'CSS', 'Node.js', 'Express'],
-    repoUrl: 'https://github.com/gavhadvishal03-vrg/FUTURE_FS_01',
+    repoUrl: 'https://github.com/gavhadvishal03-vrg/portfolio',
     repoLabel: 'Source Code',
-    liveUrl: 'https://gavhadvishal03-vrg.github.io/FUTURE_FS_01/',
+    liveUrl: 'https://gavhadvishal03-vrg.github.io/portfolio/',
     summary:
       'This responsive, SEO-ready portfolio built with React, a modular Vanilla CSS design system, interactive academic insights, dark/light themes, and an optional Express contact API.',
     overview:

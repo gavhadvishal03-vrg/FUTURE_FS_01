@@ -29,7 +29,7 @@ A clean, responsive, SEO-ready personal portfolio website featuring verified aca
 ## Folder Structure
 
 ```text
-FUTURE_FS_01/
+portfolio/
 ├── public/
 │   ├── images/          # Project editorial artwork
 │   ├── favicon.svg
@@ -80,13 +80,13 @@ Edit **`src/data/portfolioData.js`** to:
 
 ## Deployment Options
 
-- **Frontend-only (Static)**: Push to GitHub and deploy with **Vercel**, **Netlify**, or **GitHub Pages** (`npm run build`, publish `dist/`). Note: set `base` in `vite.config.js` if deploying to a GitHub Pages subpath (`/FUTURE_FS_01/`).
+- **Frontend-only (Static)**: Push to GitHub and deploy with **Vercel**, **Netlify**, or **GitHub Pages** (`npm run build`, publish `dist/`). Note: set `base` in `vite.config.js` if deploying to a GitHub Pages subpath (`/portfolio/`).
 - **Full-stack (Frontend + Contact API)**: Deploy as a Node web service on **Render**, **Railway**, or **Cloud Run** using build command `npm run build` and start command `node server/index.js` with SMTP env vars configured.
 
-## Publishing to GitHub (`FUTURE_FS_01`)
+## Publishing to GitHub (`portfolio`)
 
 ```bash
-git remote add origin https://github.com/gavhadvishal03-vrg/FUTURE_FS_01.git
+git remote add origin https://github.com/gavhadvishal03-vrg/portfolio.git
 git branch -M main
 git push -u origin main
 ```

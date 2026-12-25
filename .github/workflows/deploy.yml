@@ -33,7 +33,7 @@ jobs:
 
       - name: Build production bundle
         env:
-          VITE_BASE: /FUTURE_FS_01/
+          VITE_BASE: /portfolio/
         run: npm run build
 
       - name: Upload Pages artifact
