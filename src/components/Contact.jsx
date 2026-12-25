@@ -1,7 +1,7 @@
 import { Check, Copy, Mail, MapPin, Send } from 'lucide-react';
 import { useState } from 'react';
 import { PROFILE } from '../data/portfolioData.js';
-import { GitHubIcon, LinkedInIcon } from './BrandIcons.jsx';
+import { GitHubIcon, InstagramIcon, LinkedInIcon } from './BrandIcons.jsx';
 
 const INITIAL_FORM = {
   name: '',
@@ -186,6 +186,34 @@ export default function Contact() {
                 {copiedKey === 'github' ? <Check size={15} /> : <Copy size={15} />}
               </button>
             </div>
+
+            {PROFILE.instagramUrl && (
+              <div className="channel-row">
+                <div className="channel-info">
+                  <InstagramIcon size={18} className="channel-icon" />
+                  <div style={{ minWidth: 0 }}>
+                    <span className="channel-label">Instagram</span>
+                    <a
+                      href={PROFILE.instagramUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="channel-value"
+                    >
+                      {PROFILE.instagramHandle}
+                    </a>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  id="copy-instagram"
+                  className="icon-btn no-print"
+                  aria-label="Copy Instagram URL"
+                  onClick={() => handleCopy('instagram', PROFILE.instagramUrl)}
+                >
+                  {copiedKey === 'instagram' ? <Check size={15} /> : <Copy size={15} />}
+                </button>
+              </div>
+            )}
 
             {PROFILE.email && (
               <div className="channel-row">

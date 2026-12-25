@@ -16,6 +16,9 @@ export default function Footer() {
           <a href={PROFILE.linkedinUrl} target="_blank" rel="noreferrer">
             LinkedIn
           </a>
+          <a href={PROFILE.instagramUrl} target="_blank" rel="noreferrer">
+            Instagram
+          </a>
           <a href="#top" className="meta-link" id="back-to-top">
             Back to top
             <ArrowUp size={14} />

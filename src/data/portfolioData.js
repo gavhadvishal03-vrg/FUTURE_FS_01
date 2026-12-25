@@ -22,6 +22,8 @@ export const PROFILE = {
   githubHandle: 'github.com/gavhadvishal03-vrg',
   linkedinUrl: 'https://www.linkedin.com/in/vishal-gavhad-6337b0358',
   linkedinHandle: 'linkedin.com/in/vishal-gavhad-6337b0358',
+  instagramUrl: 'https://www.instagram.com/vi5hal_gavhad',
+  instagramHandle: 'instagram.com/vi5hal_gavhad',
   repoName: 'FUTURE_FS_01',
 };
 
