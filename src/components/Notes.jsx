@@ -22,7 +22,7 @@ export default function Notes() {
   return (
     <section
       id="notes"
-      className="section notes-section"
+      className="section section-alt notes-section"
       aria-labelledby="notes-heading"
     >
       <div className="container">
@@ -40,7 +40,7 @@ export default function Notes() {
         </div>
 
         <div className="notes-grid">
-          {NOTES.map((note) => (
+          {NOTES.map((note, idx) => (
             <button
               key={note.id}
               type="button"
@@ -48,10 +48,9 @@ export default function Notes() {
               className="note-card"
               onClick={() => setActiveNote(note)}
             >
-              <div className="note-meta">
+              <div className="note-index">
+                <span>NOTE {String(idx + 1).padStart(2, '0')} · {note.date}</span>
                 <span className="mono-tag">{note.tag}</span>
-                <span>{note.date}</span>
-                <span>· {note.readTime}</span>
               </div>
               <h3 className="note-title">{note.title}</h3>
               <p className="note-excerpt">{note.excerpt}</p>

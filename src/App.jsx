@@ -4,6 +4,7 @@ import Credentials from './components/Credentials.jsx';
 import Footer from './components/Footer.jsx';
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
+import Marquee from './components/Marquee.jsx';
 import Notes from './components/Notes.jsx';
 import Projects from './components/Projects.jsx';
 import Resume from './components/Resume.jsx';
@@ -13,7 +14,7 @@ export default function App() {
     try {
       const saved = localStorage.getItem('vg_theme');
       if (saved === 'light' || saved === 'dark') return saved;
-      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      return 'light'; // Default to signature Cream + Black + Orange poster palette
     } catch {
       return 'light';
     }
@@ -42,6 +43,7 @@ export default function App() {
 
       <main id="main-content">
         <Hero />
+        <Marquee />
         <Projects />
         <Resume />
         <Credentials />

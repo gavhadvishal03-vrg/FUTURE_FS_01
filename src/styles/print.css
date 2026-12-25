@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Clean Printable Resume Stylesheet
+   ========================================================================== */
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 10.5pt;
+  }
+
+  .site-header,
+  .marquee-band,
+  .no-print,
+  .contact-form,
+  .notes-section,
+  .modal-backdrop,
+  .hero-visual-media {
+    display: none;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .section,
+  .section-alt,
+  .hero {
+    background: #ffffff;
+    border-top: 1px solid #cbd5e1;
+    padding-block: 14pt;
+    animation: none;
+  }
+
+  .timeline::before,
+  .timeline-item::before {
+    display: none;
+  }
+
+  .timeline {
+    padding-left: 0;
+  }
+
+  .edu-item,
+  .project-card,
+  .skill-group,
+  .cred-card,
+  .hero-visual-card {
+    box-shadow: none;
+    border: 1px solid #cbd5e1;
+    break-inside: avoid;
+  }
+
+  .project-media {
+    display: none;
+  }
+
+  .credentials-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8pt;
+  }
+}

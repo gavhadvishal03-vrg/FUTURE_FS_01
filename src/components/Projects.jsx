@@ -51,10 +51,13 @@ export default function Projects() {
         </div>
 
         <div className="projects-grid">
-          {visibleProjects.map((project) => (
+          {visibleProjects.map((project, idx) => (
             <article key={project.id} className="project-card">
               <div className="project-media">
                 <img src={project.image} alt={project.imageAlt} loading="lazy" />
+                <span className="project-index-badge" aria-hidden="true">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
               </div>
 
               <div className="project-body">

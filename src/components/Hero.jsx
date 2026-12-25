@@ -10,14 +10,21 @@ export default function Hero() {
   return (
     <section id="top" className="hero" aria-label="Introduction">
       <div className="container hero-grid">
-        <div>
-          <p className="hero-kicker">{PROFILE.availability}</p>
+        <div className="hero-content">
+          <p className="availability-pill">
+            <span className="availability-dot" aria-hidden="true" />
+            {PROFILE.availability}
+          </p>
+
           <h1 className="hero-title">
-            Vishal Rajendra <em>Gavhad</em>
+            Hi, I&apos;m{' '}
+            <span className="hero-highlight">Vishal Rajendra Gavhad</span>
           </h1>
+
           <p className="hero-role">
             {PROFILE.role} · {PROFILE.tagline}
           </p>
+
           <p className="hero-bio">{PROFILE.bio}</p>
 
           <div className="hero-actions no-print">
@@ -32,7 +39,7 @@ export default function Hero() {
               onClick={handlePrintResume}
             >
               <FileText size={16} />
-              Save Resume PDF
+              Download Resume PDF
             </button>
           </div>
 
@@ -64,17 +71,23 @@ export default function Hero() {
           </div>
         </div>
 
-        <aside className="snapshot-ledger" aria-label="Academic and training snapshot">
-          <h2 className="ledger-heading">Profile Snapshot</h2>
-          {SNAPSHOT_METRICS.map((item) => (
-            <div key={item.label} className="ledger-row">
-              <div>
-                <span className="ledger-label">{item.label}</span>
-                <span className="ledger-note">{item.note}</span>
+        <aside className="hero-visual-card" aria-label="Workspace and academic snapshot">
+          <div className="hero-visual-media">
+            <img
+              src="/images/portfolio-fs01.jpg"
+              alt="Clean minimal software engineering desk representing Vishal Gavhad's workspace"
+            />
+          </div>
+
+          <div className="hero-stats-grid">
+            {SNAPSHOT_METRICS.map((item) => (
+              <div key={item.label} className="hero-stat-cell">
+                <span className="hero-stat-value">{item.value}</span>
+                <span className="hero-stat-label">{item.label}</span>
+                <span className="hero-stat-note">{item.note}</span>
               </div>
-              <span className="ledger-value">{item.value}</span>
-            </div>
-          ))}
+            ))}
+          </div>
         </aside>
       </div>
     </section>

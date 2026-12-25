@@ -66,7 +66,7 @@ export default function GradeChart({ semesters, unit, max }) {
                 x2={width - padX}
                 y1={y}
                 y2={y}
-                stroke="var(--hairline)"
+                stroke="var(--border)"
                 strokeDasharray="3 4"
               />
               <text
@@ -74,7 +74,7 @@ export default function GradeChart({ semesters, unit, max }) {
                 y={y + 4}
                 textAnchor="end"
                 fontSize="11"
-                fill="var(--ink-muted)"
+                fill="var(--text-secondary)"
                 style={{ fontFamily: 'var(--font-mono)' }}
               >
                 {unit === 'SGPA' ? tick.toFixed(1) : `${Math.round(tick)}%`}
@@ -83,12 +83,12 @@ export default function GradeChart({ semesters, unit, max }) {
           );
         })}
 
-        <path d={areaPath} fill="var(--accent-soft)" />
+        <path d={areaPath} fill="rgba(37, 99, 235, 0.1)" />
         <path
           d={linePath}
           fill="none"
-          stroke="var(--accent)"
-          strokeWidth="2.2"
+          stroke="var(--blue)"
+          strokeWidth="2.5"
           strokeLinejoin="round"
           strokeLinecap="round"
         />
@@ -110,17 +110,17 @@ export default function GradeChart({ semesters, unit, max }) {
                 cx={p.x}
                 cy={p.y}
                 r={isActive ? 7 : 5}
-                fill="var(--bg-elevated)"
-                stroke="var(--accent)"
-                strokeWidth={isActive ? 2.8 : 2}
+                fill="var(--card-bg)"
+                stroke="var(--blue)"
+                strokeWidth={isActive ? 3 : 2.2}
               />
               <text
                 x={p.x}
-                y={p.y - 12}
+                y={p.y - 13}
                 textAnchor="middle"
                 fontSize="11"
-                fontWeight={isActive ? '600' : '500'}
-                fill={isActive ? 'var(--accent)' : 'var(--ink)'}
+                fontWeight="600"
+                fill={isActive ? 'var(--blue)' : 'var(--text-main)'}
                 style={{ fontFamily: 'var(--font-mono)' }}
               >
                 {p.sem.displayScore}
@@ -130,7 +130,7 @@ export default function GradeChart({ semesters, unit, max }) {
                 y={height - 10}
                 textAnchor="middle"
                 fontSize="11"
-                fill="var(--ink-muted)"
+                fill="var(--text-secondary)"
                 style={{ fontFamily: 'var(--font-mono)' }}
               >
                 {p.sem.term}

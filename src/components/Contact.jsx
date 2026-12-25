@@ -124,10 +124,10 @@ export default function Contact() {
   return (
     <section id="contact" className="section" aria-labelledby="contact-heading">
       <div className="container contact-grid">
-        <div>
+        <div className="contact-info-col">
           <p className="eyebrow">Contact</p>
           <h2 id="contact-heading" className="section-title">
-            Let&apos;s talk about internships, roles, or collaborations
+            Let&apos;s connect about roles or projects
           </h2>
           <p className="section-subtitle">
             Open to software development internships, full-stack web projects, and graduate
@@ -137,8 +137,10 @@ export default function Contact() {
           <div className="channel-list">
             <div className="channel-row">
               <div className="channel-info">
-                <LinkedInIcon size={18} className="channel-icon" />
-                <div style={{ minWidth: 0 }}>
+                <span className="channel-icon-box">
+                  <LinkedInIcon size={18} />
+                </span>
+                <div className="channel-text">
                   <span className="channel-label">LinkedIn</span>
                   <a
                     href={PROFILE.linkedinUrl}
@@ -163,8 +165,10 @@ export default function Contact() {
 
             <div className="channel-row">
               <div className="channel-info">
-                <GitHubIcon size={18} className="channel-icon" />
-                <div style={{ minWidth: 0 }}>
+                <span className="channel-icon-box">
+                  <GitHubIcon size={18} />
+                </span>
+                <div className="channel-text">
                   <span className="channel-label">GitHub</span>
                   <a
                     href={PROFILE.githubUrl}
@@ -190,8 +194,10 @@ export default function Contact() {
             {PROFILE.instagramUrl && (
               <div className="channel-row">
                 <div className="channel-info">
-                  <InstagramIcon size={18} className="channel-icon" />
-                  <div style={{ minWidth: 0 }}>
+                  <span className="channel-icon-box">
+                    <InstagramIcon size={18} />
+                  </span>
+                  <div className="channel-text">
                     <span className="channel-label">Instagram</span>
                     <a
                       href={PROFILE.instagramUrl}
@@ -218,8 +224,10 @@ export default function Contact() {
             {PROFILE.email && (
               <div className="channel-row">
                 <div className="channel-info">
-                  <Mail size={18} className="channel-icon" aria-hidden="true" />
-                  <div style={{ minWidth: 0 }}>
+                  <span className="channel-icon-box">
+                    <Mail size={18} />
+                  </span>
+                  <div className="channel-text">
                     <span className="channel-label">Email</span>
                     <a href={`mailto:${PROFILE.email}`} className="channel-value">
                       {PROFILE.email}
@@ -240,8 +248,10 @@ export default function Contact() {
 
             <div className="channel-row">
               <div className="channel-info">
-                <MapPin size={18} className="channel-icon" aria-hidden="true" />
-                <div style={{ minWidth: 0 }}>
+                <span className="channel-icon-box">
+                  <MapPin size={18} />
+                </span>
+                <div className="channel-text">
                   <span className="channel-label">Location</span>
                   <span className="channel-value">{PROFILE.location}</span>
                 </div>

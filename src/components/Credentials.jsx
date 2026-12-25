@@ -18,7 +18,7 @@ const FILTERS = [
 
 export default function Credentials() {
   const [filter, setFilter] = useState('All');
-  const [openId, setOpenId] = useState('cert-ssi-java');
+  const [openId, setOpenId] = useState(null);
 
   const visible =
     filter === 'All' ? CREDENTIALS : CREDENTIALS.filter((item) => item.kind === filter);
@@ -33,8 +33,7 @@ export default function Credentials() {
               Certifications &amp; workshops
             </h2>
             <p className="section-subtitle">
-              Select any record below to view completed topics, simulation tasks, or recognition
-              details.
+              Select any card to preview completed coursework, simulation tasks, or event details.
             </p>
           </div>
 
@@ -59,30 +58,37 @@ export default function Credentials() {
           </div>
         </div>
 
-        <div className="credentials-list">
+        <div className="credentials-grid">
           {visible.map((item) => {
             const isOpen = openId === item.id;
             const isHonors = item.highlight.includes('Grade "S"');
             return (
-              <div key={item.id} className="cred-row">
+              <article key={item.id} className="cred-card">
                 <button
                   type="button"
                   id={`cred-toggle-${item.id}`}
-                  className="cred-trigger"
+                  className="cred-card-trigger"
                   aria-expanded={isOpen}
                   onClick={() => setOpenId(isOpen ? null : item.id)}
                 >
-                  <span className="cred-date">{item.date}</span>
+                  <div className="cred-card-top">
+                    <span className="cred-date">{item.date}</span>
+                    <span className={isHonors ? 'badge-honors' : 'mono-tag'}>
+                      {item.highlight}
+                    </span>
+                  </div>
+
                   <span className="cred-title">{item.title}</span>
                   <span className="cred-issuer">{item.issuer}</span>
-                  <span className="cred-right">
-                    <span className={isHonors ? 'badge-gold' : 'mono-tag'}>{item.highlight}</span>
+
+                  <div className="cred-card-footer">
+                    <span>{isOpen ? 'Hide details' : 'Preview details'}</span>
                     <ChevronDown
                       size={16}
                       className={`cred-chevron${isOpen ? ' open' : ''}`}
                       aria-hidden="true"
                     />
-                  </span>
+                  </div>
                 </button>
 
                 {isOpen && (
@@ -90,7 +96,7 @@ export default function Credentials() {
                     <p style={{ margin: 0 }}>{item.summary}</p>
                   </div>
                 )}
-              </div>
+              </article>
             );
           })}
         </div>

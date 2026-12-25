@@ -47,7 +47,7 @@ export default function ProjectModal({ project, onClose }) {
           <h3 id="project-modal-title" className="modal-title">
             {project.title}
           </h3>
-          <p style={{ color: 'var(--ink-secondary)', margin: 0 }}>{project.overview}</p>
+          <p className="modal-lead">{project.overview}</p>
 
           <h4 className="modal-subheading">Engineering Highlights</h4>
           <ul className="modal-list">
@@ -57,7 +57,7 @@ export default function ProjectModal({ project, onClose }) {
           </ul>
 
           <h4 className="modal-subheading">Key Takeaways</h4>
-          <p style={{ color: 'var(--ink-secondary)', margin: 0 }}>{project.learnings}</p>
+          <p className="modal-lead">{project.learnings}</p>
 
           <h4 className="modal-subheading">Technology Stack</h4>
           <div className="project-stack" style={{ marginBottom: 0 }}>

@@ -18,7 +18,7 @@ export default function Resume() {
   };
 
   return (
-    <section id="resume" className="section" aria-labelledby="resume-heading">
+    <section id="resume" className="section section-alt" aria-labelledby="resume-heading">
       <div className="container">
         <div className="section-header">
           <div>
@@ -68,7 +68,8 @@ export default function Resume() {
               const isOpen = Boolean(expandedEdu[edu.id]);
 
               return (
-                <article key={edu.id} className="edu-item">
+                <div key={edu.id} className="timeline-item">
+                <article className="edu-item">
                   <div className="edu-top">
                     <div>
                       <p className="edu-period">{edu.period}</p>
@@ -95,7 +96,7 @@ export default function Resume() {
                   {hasSemesters && (
                     <>
                       <div className="edu-expand-bar no-print">
-                        <span style={{ fontSize: '0.84rem', color: 'var(--ink-muted)' }}>
+                        <span style={{ fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
                           {edu.semesters.length} verified semester records (private identifiers
                           omitted)
                         </span>
@@ -150,6 +151,7 @@ export default function Resume() {
                     </>
                   )}
                 </article>
+                </div>
               );
             })}
           </div>
@@ -177,7 +179,8 @@ export default function Resume() {
         {activeTab === 'experience' && (
           <div className="timeline" role="tabpanel" aria-labelledby="resume-tab-experience">
             {EXPERIENCE.map((exp) => (
-              <article key={exp.organization} className="edu-item">
+              <div key={exp.organization} className="timeline-item">
+              <article className="edu-item">
                 <div className="edu-top">
                   <div>
                     <p className="edu-period">
@@ -194,7 +197,7 @@ export default function Resume() {
                   </div>
                 </div>
 
-                <p style={{ margin: '1.1rem 0 0', color: 'var(--ink-secondary)' }}>
+                <p style={{ margin: '1rem 0 0', color: 'var(--text-secondary)' }}>
                   {exp.description}
                 </p>
                 <ul className="edu-highlights">
@@ -203,6 +206,7 @@ export default function Resume() {
                   ))}
                 </ul>
               </article>
+              </div>
             ))}
           </div>
         )}

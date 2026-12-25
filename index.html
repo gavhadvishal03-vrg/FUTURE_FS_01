@@ -13,7 +13,7 @@
       content="Vishal Gavhad, Vishal Rajendra Gavhad, Software Developer, Java, Python, Web Development, Full Stack Developer, PHP, MySQL, React, MGM University, Chhatrapati Sambhajinagar, Portfolio"
     />
     <meta name="author" content="Vishal Rajendra Gavhad" />
-    <meta name="theme-color" content="#0f5c5c" />
+    <meta name="theme-color" content="#2563EB" />
 
     <!-- Open Graph / LinkedIn -->
     <meta property="og:type" content="website" />
@@ -35,11 +35,11 @@
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Typography -->
+    <!-- Typography: Inter + Manrope -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
 
@@ -96,7 +96,7 @@
       (function () {
         try {
           var saved = localStorage.getItem('vg_theme');
-          var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          var theme = saved === 'dark' || saved === 'light' ? saved : 'light';
           document.documentElement.setAttribute('data-theme', theme);
         } catch (e) {}
       })();

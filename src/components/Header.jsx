@@ -49,8 +49,10 @@ export default function Header({ theme, onToggleTheme }) {
     <header className={`site-header${scrolled ? ' scrolled' : ''}`}>
       <div className="container header-inner">
         <a href="#top" className="wordmark" id="header-wordmark" onClick={handleNavClick}>
-          {PROFILE.shortName}
-          <span className="wordmark-dot">.</span>
+          <span className="logo-mark" aria-hidden="true">
+            VG
+          </span>
+          <span className="wordmark-text">{PROFILE.shortName}</span>
         </a>
 
         <nav className="desktop-nav" aria-label="Primary navigation">
@@ -67,6 +69,15 @@ export default function Header({ theme, onToggleTheme }) {
         </nav>
 
         <div className="header-actions">
+          <button
+            type="button"
+            id="header-resume-btn"
+            className="btn btn-primary btn-sm header-resume-btn"
+            onClick={() => window.print()}
+          >
+            Resume
+          </button>
+
           <button
             type="button"
             id="theme-toggle"

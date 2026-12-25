@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VG Monogram">
-  <rect width="64" height="64" rx="14" fill="#0f5c5c" />
-  <path d="M16 20h5.4l6.8 18.8L35 20h5.2L30.8 44h-5.3L16 20z" fill="#f7f6f2" />
-  <path d="M48 31.2v12.8h-4.1l-.5-2.6c-1.2 1.9-3.3 3.1-6 3.1-3.1 0-5.4-1.3-6.8-3.6l3.4-2.4c.8 1.2 2 1.9 3.6 1.9 2.6 0 4.6-1.4 5.1-3.9H39v-5.3h9z" fill="#d9e7e5" />
+  <rect width="64" height="64" rx="14" fill="#0F172A" />
+  <circle cx="50" cy="14" r="5" fill="#2563EB" />
+  <path d="M14 21h5.8l6.6 18.2L33 21h5.7L29.4 45h-6.1L14 21z" fill="#FFFFFF" />
+  <path d="M50 32.8V45h-4.4l-.5-2.4c-1.1 1.8-3 2.9-5.5 2.9-2.8 0-4.9-1.2-6.1-3.4l3.5-2.2c.7 1.1 1.7 1.7 3.1 1.7 2.2 0 4-1.1 4.5-3.4h-4.1v-5.4H50z" fill="#93C5FD" />
 </svg>
