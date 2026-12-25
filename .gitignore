@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+
+# Submitted contact form data (keep private)
+server/data/messages.json
+
+# Logs and editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
