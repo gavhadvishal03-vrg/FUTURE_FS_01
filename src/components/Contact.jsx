@@ -64,8 +64,44 @@ export default function Contact() {
 
     setSubmitting(true);
     const draftSummary = `Subject: ${form.subject.trim()}\nFrom: ${form.name.trim()} (${form.email.trim()})\n\n${form.message.trim()}`;
+    const web3formsKey = (import.meta.env.VITE_WEB3FORMS_KEY || PROFILE.web3formsKey || '').trim();
 
     try {
+      if (web3formsKey) {
+        const w3fResponse = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            access_key: web3formsKey,
+            name: form.name.trim(),
+            email: form.email.trim(),
+            subject: `[Portfolio] ${form.subject.trim()}`,
+            message: form.message.trim(),
+            from_name: 'Vishal Gavhad Portfolio',
+            botcheck: form.website,
+          }),
+        });
+
+        const w3fData = await w3fResponse.json();
+        if (!w3fResponse.ok || !w3fData.success) {
+          setStatus({
+            kind: 'error',
+            text: w3fData.message || 'Could not send your message. Please try again or reach out on LinkedIn.',
+          });
+        } else {
+          setStatus({
+            kind: 'success',
+            text: 'Thank you — your message has been sent. I will get back to you soon.',
+            draft: draftSummary,
+          });
+          setForm(INITIAL_FORM);
+        }
+        return;
+      }
+
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -260,8 +296,8 @@ export default function Contact() {
           </div>
 
           <p className="contact-note">
-            Prefer direct outreach? Connect on LinkedIn or send a note here — messages are handled
-            by the portfolio&apos;s Express API with optional email notifications.
+            Prefer direct outreach? Connect on LinkedIn or send a note here — messages are delivered
+            straight to my inbox.
           </p>
         </div>
 

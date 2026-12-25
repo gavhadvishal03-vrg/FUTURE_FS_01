@@ -18,6 +18,7 @@ export const PROFILE = {
     'Actively sharpening practical cybersecurity, data visualization, and Generative AI skills through structured industry programs.',
   ],
   email: '', // Optional: add your public contact email here (e.g. "you@example.com")
+  web3formsKey: '1288984a-11aa-4e72-b76f-9ed3502ca861', // Free public Web3Forms access key from https://web3forms.com/
   githubUrl: 'https://github.com/gavhadvishal03-vrg',
   githubHandle: 'github.com/gavhadvishal03-vrg',
   linkedinUrl: 'https://www.linkedin.com/in/vishal-gavhad-6337b0358',

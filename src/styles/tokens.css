@@ -29,7 +29,7 @@
   --warn-bg: #eff6ff;
 
   /* Header Backdrop */
-  --header-bg: rgba(255, 255, 255, 0.88);
+  --header-bg: rgba(255, 255, 255, 0.96);
 
   /* Typography */
   --font-display: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -71,7 +71,7 @@
   --border: #25334d;
   --border-strong: rgba(248, 250, 252, 0.24);
   --blue-light: rgba(37, 99, 235, 0.18);
-  --header-bg: rgba(15, 23, 42, 0.88);
+  --header-bg: rgba(15, 23, 42, 0.96);
   --success-bg: rgba(22, 163, 74, 0.18);
   --error: #f87171;
   --error-bg: rgba(248, 113, 113, 0.12);
