@@ -5,17 +5,17 @@ A clean, responsive, SEO-ready personal portfolio website featuring verified aca
 
 ## Key Features
 
-- **Editorial Responsive UI**: Custom Vanilla CSS design system with warm alabaster light mode, rich graphite dark mode, fluid typography (`Fraunces`, `Plus Jakarta Sans`, `JetBrains Mono`), and smooth responsive layouts for mobile, tablet, and desktop.
+- **Light Professional Responsive UI**: Modular Vanilla CSS design system (`#0F172A` navy, `#2563EB` blue, `#FFFFFF`/`#F8FAFC` surfaces, `#16A34A` availability indicator) with optional navy dark mode, fluid `clamp()` typography (`Inter`, `Manrope`, `JetBrains Mono`), and smooth layouts from `320px` to `1920px`.
 - **Projects Showcase & Case-Study Modals**: Category filtering (`All`, `Web & AI`, `Java`, `Python`) with bespoke project artwork and accessible modals supporting `Escape` dismissal.
 - **Interactive Resume**:
-  - **Education & Grades**: Expandable B.Tech CSE (MGM University) and Diploma (Government Polytechnic, Ambad) semester breakdowns paired with interactive SVG progression charts.
-  - **Skills & Stack**: Structured index across Programming Languages, Web & Databases, Tools & Engineering, and AI/Security/Emerging Tech.
-  - **Experience**: 6-week Website Development industrial training at Ekatta Innovators LLP (2022).
+  - **Education & Grades**: Vertical timeline with expandable B.Tech CSE (MGM University) and Diploma (Government Polytechnic, Ambad) semester breakdowns paired with interactive SVG progression charts.
+  - **Skills & Stack**: Clean card grid across Programming Languages, Web & Databases, Tools & Engineering, and AI/Security/Emerging Tech (no fake percentage bars).
+  - **Experience**: 6-week Website Development industrial training at Ekatta Innovators LLP (2022) on the vertical timeline.
   - **Print / Save PDF**: Tailored `@media print` stylesheet for recruiter-friendly resume output.
-- **Credentials Ledger**: Filterable list covering 7 verified certifications and 5 workshops/events with expandable details.
+- **Credentials Grid**: Filterable 3-column certificate card grid covering 7 verified certifications and 5 workshops/events with expandable details.
 - **Engineering Notes**: Minimal journal section opening readable articles inside an accessible modal.
 - **Full-Stack Contact Workflow**:
-  - Frontend validation, honeypot spam protection, copy-to-clipboard profile buttons.
+  - Social contact cards (LinkedIn, GitHub, Instagram, Location) with one-click copy buttons, frontend validation, and honeypot spam protection.
   - Optional Express endpoint (`POST /api/contact`) with rate limiting, local JSON persistence (`server/data/messages.json`, git-ignored), and optional Nodemailer SMTP email alerts.
   - Transparent static-preview fallback if hosted without a backend (never falsely claims an email was sent).
 - **SEO Ready**: Semantic HTML5 structure, descriptive `<title>` & meta description, Open Graph / Twitter Card tags, JSON-LD `Person` schema, `robots.txt`, and `sitemap.xml`.
@@ -23,7 +23,7 @@ A clean, responsive, SEO-ready personal portfolio website featuring verified aca
 
 ## Tech Stack
 
-- **Frontend**: React, Vite, Vanilla CSS, Lucide React
+- **Frontend**: React, Vite, Vanilla CSS (modular), Lucide React
 - **Backend (Optional)**: Node.js, Express, CORS, Dotenv, Nodemailer
 - **Storage**: Local JSON file (`server/data/messages.json`) — easily swapped for MongoDB or MySQL
 
@@ -39,11 +39,10 @@ FUTURE_FS_01/
 ├── server/
 │   └── index.js         # Optional Express contact API + SPA static server
 ├── src/
-│   ├── components/      # Header, Hero, Projects, ProjectModal, Resume, GradeChart, Credentials, Notes, Contact, Footer
+│   ├── components/      # BrandIcons, Header, Hero, Marquee, Projects, ProjectModal, Resume, GradeChart, Credentials, Notes, Contact, Footer
 │   ├── data/
 │   │   └── portfolioData.js  # Single source of truth for all content
-│   ├── styles/
-│   │   └── index.css    # Complete Vanilla CSS design system + print stylesheet
+│   ├── styles/          # Modular CSS: tokens, base, components, sections, responsive, print, index
 │   ├── App.jsx
 │   └── main.jsx
 ├── .env.example
