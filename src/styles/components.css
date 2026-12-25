@@ -388,6 +388,57 @@
   object-fit: cover;
 }
 
+.modal-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.65rem;
+  padding: 0.85rem clamp(1.35rem, 3vw, 2.15rem) 0;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.85rem;
+}
+
+.modal-thumb {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border);
+  background-color: var(--card-bg);
+  text-align: left;
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+
+.modal-thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.modal-thumb span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.modal-thumb:hover {
+  border-color: rgba(37, 99, 235, 0.45);
+}
+
+.modal-thumb.active {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.16);
+}
+
+.modal-thumb.active span {
+  color: var(--blue);
+}
+
 .modal-close {
   position: sticky;
   float: right;

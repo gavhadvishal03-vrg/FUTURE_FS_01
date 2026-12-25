@@ -1,7 +1,13 @@
 import { ExternalLink, X } from 'lucide-react';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 export default function ProjectModal({ project, onClose }) {
+  const gallery =
+    project.gallery && project.gallery.length > 0
+      ? project.gallery
+      : [{ src: project.image, label: project.title }];
+  const [activeIndex, setActiveIndex] = useState(0);
+
   useEffect(() => {
     const onKeyDown = (e) => {
       if (e.key === 'Escape') onClose();
@@ -14,6 +20,8 @@ export default function ProjectModal({ project, onClose }) {
       window.removeEventListener('keydown', onKeyDown);
     };
   }, [onClose]);
+
+  const currentShot = gallery[activeIndex] || gallery[0];
 
   return (
     <div
@@ -37,8 +45,26 @@ export default function ProjectModal({ project, onClose }) {
         </button>
 
         <div className="modal-hero">
-          <img src={project.image} alt={project.imageAlt} />
+          <img src={currentShot.src} alt={`${project.title} — ${currentShot.label}`} />
         </div>
+
+        {gallery.length > 1 && (
+          <div className="modal-gallery" role="tablist" aria-label="Project screenshots">
+            {gallery.map((shot, idx) => (
+              <button
+                key={shot.src}
+                type="button"
+                role="tab"
+                aria-selected={idx === activeIndex}
+                className={`modal-thumb${idx === activeIndex ? ' active' : ''}`}
+                onClick={() => setActiveIndex(idx)}
+              >
+                <img src={shot.src} alt={shot.label} />
+                <span>{shot.label}</span>
+              </button>
+            ))}
+          </div>
+        )}
 
         <div className="modal-content">
           <p className="eyebrow">
@@ -77,6 +103,17 @@ export default function ProjectModal({ project, onClose }) {
                 className="btn btn-primary"
               >
                 {project.repoLabel || 'Open GitHub Repository'}
+                <ExternalLink size={15} />
+              </a>
+            )}
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-secondary"
+              >
+                Live Demo
                 <ExternalLink size={15} />
               </a>
             )}
