@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="site-footer no-print">
       <div className="container footer-inner">
         <div>
-          © 2026 {PROFILE.fullName} · {PROFILE.repoName} (Future Interns Task 1)
+          © 2026 {PROFILE.fullName} · {PROFILE.location}
         </div>
 
         <div className="footer-links">

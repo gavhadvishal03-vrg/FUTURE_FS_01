@@ -1,6 +1,5 @@
-# Vishal Rajendra Gavhad — Personal Professional Portfolio (`FUTURE_FS_01`)
+# Vishal Rajendra Gavhad — Personal Professional Portfolio
 
-Built for **Future Interns — Full Stack Web Development **.  
 A clean, responsive, SEO-ready personal portfolio website featuring verified academic milestones, projects, industrial web training, certifications, engineering notes, dark/light theme support, print-ready resume formatting, and an optional Node.js/Express contact API with SMTP email notification support.
 
 ## Key Features

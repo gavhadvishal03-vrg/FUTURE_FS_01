@@ -24,7 +24,6 @@ export const PROFILE = {
   linkedinHandle: 'linkedin.com/in/vishal-gavhad-6337b0358',
   instagramUrl: 'https://www.instagram.com/vi5hal_gavhad',
   instagramHandle: 'instagram.com/vi5hal_gavhad',
-  repoName: 'FUTURE_FS_01',
 };
 
 export const SNAPSHOT_METRICS = [
@@ -43,7 +42,7 @@ export const PROJECTS = [
     year: '2026',
     featured: true,
     image: `${import.meta.env.BASE_URL}images/soet-portal.jpg`,
-    imageAlt: 'Minimalist glass and concrete modern university campus representing the SOET portal project',
+    imageAlt: 'Minimalist white concrete university atrium with a royal blue translucent glass sphere centerpiece',
     stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'AI Chatbot'],
     repoUrl: 'https://github.com/gavhadvishal03-vrg/SOET_College_Project',
     liveUrl: null,
@@ -68,7 +67,7 @@ export const PROJECTS = [
     year: '2025',
     featured: true,
     image: `${import.meta.env.BASE_URL}images/inventory-java.jpg`,
-    imageAlt: 'Structured matte gray, brushed steel, and teal modular blocks representing inventory management',
+    imageAlt: 'Structured white blocks, brushed steel cubes, deep navy bases, and blue acrylic accents representing inventory management',
     stack: ['Java', 'OOP', 'Data Structures'],
     repoUrl: 'https://github.com/gavhadvishal03-vrg',
     repoLabel: 'View GitHub Profile',
@@ -93,7 +92,7 @@ export const PROJECTS = [
     year: '2025',
     featured: false,
     image: `${import.meta.env.BASE_URL}images/bank-python.jpg`,
-    imageAlt: 'Dark anodized graphite architectural arches with warm cream paper cards symbolizing banking logic',
+    imageAlt: 'Deep navy geometric arches intersecting crisp white layered planes with a blue metallic disc representing banking logic',
     stack: ['Python', 'Program Logic', 'Data Handling'],
     repoUrl: 'https://github.com/gavhadvishal03-vrg',
     repoLabel: 'View GitHub Profile',
@@ -111,25 +110,25 @@ export const PROJECTS = [
       'Sharpened state management, defensive input checking, and clean function structuring in Python.',
   },
   {
-    id: 'personal-portfolio-fs01',
+    id: 'personal-portfolio',
     title: 'Personal Portfolio & Contact API',
     category: 'Web & AI',
-    type: 'Future Interns · Task 1',
+    type: 'Full-Stack Web Project',
     year: '2026',
     featured: false,
     image: `${import.meta.env.BASE_URL}images/portfolio-fs01.jpg`,
-    imageAlt: 'Minimal overhead desk with dark aluminum laptop, open cream notebook, and teal bookmark ribbon',
+    imageAlt: 'Minimal overhead desk with silver laptop, white notebook with blue ribbon bookmark, navy pen, and espresso cup',
     stack: ['React', 'Vite', 'JavaScript', 'CSS', 'Node.js', 'Express'],
     repoUrl: 'https://github.com/gavhadvishal03-vrg/FUTURE_FS_01',
-    repoLabel: 'FUTURE_FS_01',
+    repoLabel: 'Source Code',
     liveUrl: null,
     summary:
-      'This responsive, SEO-ready portfolio built with React, a custom Vanilla CSS design system, interactive academic insights, dark/light themes, and an optional Express contact API.',
+      'This responsive, SEO-ready portfolio built with React, a modular Vanilla CSS design system, interactive academic insights, dark/light themes, and an optional Express contact API.',
     overview:
-      'Created for Task 1 of the Future Interns Full Stack Web Development track (`FUTURE_FS_01`). Designed as an honest digital resume and proof-of-work hub with accessible typography, printable resume formatting, project case-study modals, and a backend-ready contact workflow supporting optional SMTP notifications.',
+      'Designed as a clean, recruiter-ready personal portfolio and proof-of-work hub with accessible typography, printable resume formatting, project case-study modals, and a backend-ready contact workflow supporting optional SMTP notifications.',
     highlights: [
-      'Custom light/dark editorial design system using Vanilla CSS tokens and fluid typography.',
-      'Interactive academic trajectory SVG charts and filterable credentials ledger.',
+      'Modular Light Professional design system built with Vanilla CSS variables and fluid typography.',
+      'Interactive academic trajectory SVG charts and filterable certifications grid.',
       'SEO foundation with Open Graph, JSON-LD Person schema, robots.txt, and sitemap.xml.',
       'Optional Node.js/Express backend validating, saving, and optionally emailing contact messages.',
     ],
@@ -506,7 +505,7 @@ export const NOTES = [
     body: [
       'During my Diploma in Computer Engineering, completing six weeks of industrial training in Website Development at Ekatta Innovators LLP bridged the gap between classroom HTML exercises and real deliverable expectations.',
       'Three habits stuck with me long after August 2022: clarifying task scope before coding, testing layouts across screen sizes instead of only on a wide laptop monitor, and treating documentation and handoff as part of finishing the task.',
-      'Those same habits guided how I structured this portfolio (`FUTURE_FS_01`) — keeping the interface calm, readable on mobile, honest about scope, and easy for another developer or recruiter to explore.',
+      'Those same habits guided how I structured this portfolio — keeping the interface calm, readable on mobile, honest about scope, and easy for another developer or recruiter to explore.',
     ],
   },
 ];

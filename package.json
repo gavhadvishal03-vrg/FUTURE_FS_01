@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Personal Professional Portfolio Website for Vishal Rajendra Gavhad (Future Interns — Full Stack Web Development Task 1)",
+  "description": "Personal Professional Portfolio Website for Vishal Rajendra Gavhad",
   "scripts": {
     "dev": "vite",
     "server": "node server/index.js",
