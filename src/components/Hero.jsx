@@ -74,7 +74,7 @@ export default function Hero() {
         <aside className="hero-visual-card" aria-label="Workspace and academic snapshot">
           <div className="hero-visual-media">
             <img
-              src="/images/portfolio-fs01.jpg"
+              src={`${import.meta.env.BASE_URL}images/portfolio-fs01.jpg`}
               alt="Clean minimal software engineering desk representing Vishal Gavhad's workspace"
             />
           </div>
